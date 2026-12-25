@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+capital-news/profile-cache.json
+capital-news/profile-cache.tmp
+testA/.kline_cache/
+Big-A-chovy/

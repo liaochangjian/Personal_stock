@@ -1,0 +1,16 @@
+{
+  "formula_mode": "comment",
+  "formula": "comment: LOW_POS & first_zt_in_N & next_day_broken & adjust_after & NOT ST",
+  "lookback_first_zt": 10,
+  "boards": [
+    "main"
+  ],
+  "scanned": 3232,
+  "elapsed_seconds": 0.87,
+  "stats": {
+    "ok": 3219,
+    "fail": 13,
+    "thin": 0
+  },
+  "hits": []
+}

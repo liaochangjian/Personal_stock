@@ -1,0 +1,31 @@
+{
+  "formula_mode": "xg_source",
+  "formula": "XG: REF(FIRST_ZT,2) AND BROKEN AND ADJUST AND NOT ST",
+  "require_low_pos": false,
+  "range_max": 1.15,
+  "boards": [
+    "main"
+  ],
+  "scanned": 3232,
+  "elapsed_seconds": 1.07,
+  "stats": {
+    "ok": 3219,
+    "fail": 13,
+    "thin": 0
+  },
+  "hits": [
+    {
+      "code": "600622",
+      "name": "光大嘉宝",
+      "board": "main",
+      "date": "2026-12-14",
+      "close": 1.95,
+      "change_2d": -2.01,
+      "range_20d": 1.1744,
+      "vol_ratio_broken": 1.18,
+      "first_zt_date": "2026-12-10",
+      "broken_date": "2026-12-11",
+      "mode": "xg_source"
+    }
+  ]
+}

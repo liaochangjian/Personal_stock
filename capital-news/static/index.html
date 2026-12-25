@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>今日资金资讯台</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="masthead">
+        <div class="masthead-copy">
+          <p class="eyebrow">独立资讯页 · 只看当天</p>
+          <h1>今日资金资讯台</h1>
+          <p class="lede">
+            只关联你自己加入的股票和当天新闻。可以按代码或名称添加，也可以移除不需要的股票。
+          </p>
+        </div>
+        <div class="masthead-actions">
+          <div class="clock">
+            <span id="todayDate">--</span>
+            <strong id="updatedAt">尚未更新</strong>
+          </div>
+          <button type="button" id="refreshBtn" class="refresh-btn">刷新当日数据</button>
+        </div>
+      </header>
+
+      <section class="stats" id="stats" aria-live="polite">
+        <article>
+          <span>我的股票</span>
+          <strong id="statStocks">--</strong>
+        </article>
+        <article>
+          <span>关联资讯</span>
+          <strong id="statNews">--</strong>
+        </article>
+        <article>
+          <span>S / A 级</span>
+          <strong id="statHigh">--</strong>
+        </article>
+        <article>
+          <span>已采集原文</span>
+          <strong id="statRaw">--</strong>
+        </article>
+      </section>
+
+      <div id="banner" class="banner hidden" role="status"></div>
+
+      <main class="layout">
+        <aside class="rail" aria-labelledby="railTitle">
+          <div class="section-head">
+            <h2 id="railTitle">我的股票</h2>
+            <p>输入代码或名称，加入你要跟踪的股票</p>
+          </div>
+          <form id="stockForm" class="stock-form">
+            <label class="sr-only" for="stockInput">股票代码或名称</label>
+            <input id="stockInput" name="stock" type="text" placeholder="例如 002565 或 顺灏股份" autocomplete="off" />
+            <button type="submit">添加</button>
+          </form>
+          <div id="searchResults" class="search-results hidden"></div>
+          <p id="stockMessage" class="stock-message" role="status"></p>
+          <button type="button" class="stock-chip is-active" data-code="" id="allStocksBtn">
+            全部关联资讯
+          </button>
+          <div id="stockList" class="stock-list"></div>
+        </aside>
+
+        <section class="feed" aria-labelledby="feedTitle">
+          <div class="section-head feed-head">
+            <div>
+              <h2 id="feedTitle">相关新闻</h2>
+              <p id="feedHint">经营点名与情绪传导分开标注</p>
+            </div>
+            <div class="filters" role="toolbar" aria-label="资讯筛选">
+              <div class="filter-group" id="gradeFilters">
+                <button type="button" data-grade="" class="is-active">全部等级</button>
+                <button type="button" data-grade="S">S</button>
+                <button type="button" data-grade="A">A</button>
+                <button type="button" data-grade="B">B</button>
+                <button type="button" data-grade="C">C</button>
+              </div>
+              <div class="filter-group" id="channelFilters">
+                <button type="button" data-channel="" class="is-active">全部通道</button>
+                <button type="button" data-channel="经营">经营</button>
+                <button type="button" data-channel="情绪">情绪</button>
+              </div>
+            </div>
+          </div>
+          <div id="newsList" class="news-list"></div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p id="disclaimer">仅供资讯整理参考，不构成投资建议。</p>
+        <p>来源覆盖财联社电报、东方财富 7×24、新浪 7×24 和当日公告。关联结果会写明通道、关注面和原因。</p>
+      </footer>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>

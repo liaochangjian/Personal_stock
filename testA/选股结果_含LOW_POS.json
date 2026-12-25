@@ -1,0 +1,17 @@
+{
+  "formula_mode": "xg_source",
+  "formula": "XG: REF(FIRST_ZT,2) AND BROKEN AND ADJUST AND NOT ST",
+  "require_low_pos": true,
+  "range_max": 1.15,
+  "boards": [
+    "main"
+  ],
+  "scanned": 3232,
+  "elapsed_seconds": 1.08,
+  "stats": {
+    "ok": 3219,
+    "fail": 13,
+    "thin": 0
+  },
+  "hits": []
+}
